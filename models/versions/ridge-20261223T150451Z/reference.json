@@ -1,0 +1,184 @@
+{
+  "area_sqft": {
+    "kind": "numeric",
+    "edges": [
+      1045.0,
+      1313.4,
+      1548.0,
+      1816.800000000001
+    ],
+    "proportions": [
+      0.19979767324228628,
+      0.20030349013657056,
+      0.19929185634800203,
+      0.20030349013657056,
+      0.20030349013657056
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "rooms": {
+    "kind": "numeric",
+    "edges": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "proportions": [
+      0.07941325240263025,
+      0.20890237733940314,
+      0.2883156297420334,
+      0.4233687405159332
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "bedrooms": {
+    "kind": "numeric",
+    "edges": [
+      2.0,
+      3.0
+    ],
+    "proportions": [
+      0.03945371775417299,
+      0.2488619119878604,
+      0.7116843702579666
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "bathrooms": {
+    "kind": "numeric",
+    "edges": [
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ],
+    "proportions": [
+      0.0025290844714213456,
+      0.33839150227617604,
+      0.13151239251390998,
+      0.2822458270106222,
+      0.2453211937278705
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "age_years": {
+    "kind": "numeric",
+    "edges": [
+      7.0,
+      29.0,
+      43.0,
+      62.0
+    ],
+    "proportions": [
+      0.19018715225088517,
+      0.20586747597369753,
+      0.18968133535660092,
+      0.2109256449165402,
+      0.20333839150227617
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "garage_cars": {
+    "kind": "numeric",
+    "edges": [
+      1.0,
+      2.0
+    ],
+    "proportions": [
+      0.04704097116843703,
+      0.2847749114820435,
+      0.6681841173495194
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "fireplaces": {
+    "kind": "numeric",
+    "edges": [
+      0.0,
+      1.0
+    ],
+    "proportions": [
+      0.0,
+      0.47546788062721296,
+      0.5245321193727871
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "overall_quality": {
+    "kind": "numeric",
+    "edges": [
+      5.0,
+      6.0,
+      7.0
+    ],
+    "proportions": [
+      0.09155285786545271,
+      0.2953970662620132,
+      0.2690945877592312,
+      0.343955488113303
+    ],
+    "metric": "psi",
+    "missing_rate": 0.0,
+    "threshold": 0.2
+  },
+  "neighborhood": {
+    "kind": "category",
+    "proportions": {
+      "NAmes": 0.16337885685381892,
+      "CollgCr": 0.09661102680829539,
+      "OldTown": 0.08295397066262013,
+      "Edwards": 0.06676783004552352,
+      "Gilbert": 0.054628224582701064,
+      "Sawyer": 0.05412240768841679,
+      "NWAmes": 0.05108750632271118,
+      "Somerst": 0.04400606980273141,
+      "NridgHt": 0.04350025290844714,
+      "BrkSide": 0.041476985331310064,
+      "Mitchel": 0.04046535154274153,
+      "SawyerW": 0.03995953464845726,
+      "Crawfor": 0.03894790085988872,
+      "IDOTRR": 0.03136064744562468,
+      "Other": 0.15073343449671206
+    },
+    "metric": "total_variation",
+    "missing_rate": 0.0,
+    "threshold": 0.15352885685381884
+  },
+  "property_type": {
+    "kind": "category",
+    "proportions": {
+      "1Fam": 0.8351036924633283,
+      "TwnhsE": 0.0738492665655033,
+      "Twnhs": 0.03995953464845726,
+      "Other": 0.051087506322711196
+    },
+    "metric": "total_variation",
+    "missing_rate": 0.0,
+    "threshold": 0.15
+  },
+  "central_air": {
+    "kind": "category",
+    "proportions": {
+      "Y": 0.9372787051087507,
+      "N": 0.06272129489124936,
+      "Other": 0.0
+    },
+    "metric": "total_variation",
+    "missing_rate": 0.0,
+    "threshold": 0.15
+  }
+}

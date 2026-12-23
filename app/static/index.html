@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ames Value Studio</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header class="nav"><a class="brand" href="/"><span class="mark">⌂</span> Ames Value Studio</a><nav><a href="#estimate">Estimator</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow"><span class="dot"></span> AMES, IOWA · PROPERTY ESTIMATOR</p>
+<h1>Discover your <em>home value.</em></h1>
+<p class="intro">Explore a historical price estimate for your Ames property, tailored to its location and features.</p>
+<a class="primary" href="#estimate"><span class="icon">↗</span> Start your estimate</a></div>
+<div class="hero-image"><img src="/static/images/house.png" alt="Architectural illustration of a contemporary home"></div>
+<div class="steps"><a href="#location"><b>01</b> Location</a><a href="#details"><b>02</b> Property</a><a href="#amenities"><b>03</b> Amenities</a><a href="#calculate"><b>04</b> Estimate</a></div>
+</section>
+<section id="estimate"><div class="section-head"><p class="eyebrow">PROPERTY DETAILS</p><h2>Build your <em>estimate.</em></h2><p>Complete the details below to calculate a historical estimate.</p></div>
+<form id="form">
+<article class="card" id="location"><span class="num">01</span><h3>Location</h3><p>Choose an Ames neighborhood.</p><label>Neighborhood<select name="neighborhood" required></select></label></article>
+<article class="card"><span class="num">02</span><h3>Property</h3><p>Use above-grade living area.</p><div class="fields" id="details"></div></article>
+<article class="card"><span class="num">03</span><h3>Amenities</h3><p>Enter the home's existing features.</p><div class="fields" id="amenities"></div></article>
+<article class="card" id="calculate"><span class="num">04</span><h3>Estimate</h3><p>Calculate the model's historical price estimate.</p><button class="primary" type="submit" id="submit">Calculate ↗</button><div id="status" role="status" aria-live="polite"></div></article>
+</form>
+<div class="result" id="result" hidden aria-live="polite"><p class="eyebrow">ESTIMATED PRICE</p><h2 id="price"></h2><p id="meta"></p><ul id="warnings" class="error"></ul><p>Historical estimate. Not a formal valuation or today's transaction price.</p></div>
+</section>
+<section id="about"><h3>About the estimate</h3><p>Educational prototype based on historical Ames, Iowa sales from 2006–2010. Prices are in USD.</p></section>
+</main><footer>Ames Value Studio · Educational prototype</footer><script src="/static/app.js" defer></script></body></html>
+

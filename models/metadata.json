@@ -1,0 +1,128 @@
+{
+  "version": "ridge-20261223T094247Z",
+  "model": "ridge",
+  "currency": "USD",
+  "area_unit": "sqft",
+  "reference_year": 2010,
+  "neighborhoods": [
+    "Blmngtn",
+    "Blueste",
+    "BrDale",
+    "BrkSide",
+    "ClearCr",
+    "CollgCr",
+    "Crawfor",
+    "Edwards",
+    "Gilbert",
+    "Greens",
+    "GrnHill",
+    "IDOTRR",
+    "Landmrk",
+    "MeadowV",
+    "Mitchel",
+    "NAmes",
+    "NPkVill",
+    "NWAmes",
+    "NoRidge",
+    "NridgHt",
+    "OldTown",
+    "SWISU",
+    "Sawyer",
+    "SawyerW",
+    "Somerst",
+    "StoneBr",
+    "Timber",
+    "Veenker"
+  ],
+  "neighborhood_counts": {
+    "NAmes": 323,
+    "CollgCr": 191,
+    "OldTown": 164,
+    "Edwards": 132,
+    "Gilbert": 108,
+    "Sawyer": 107,
+    "NWAmes": 101,
+    "Somerst": 87,
+    "NridgHt": 86,
+    "BrkSide": 82,
+    "Mitchel": 80,
+    "SawyerW": 79,
+    "Crawfor": 77,
+    "IDOTRR": 62,
+    "NoRidge": 53,
+    "Timber": 45,
+    "SWISU": 28,
+    "ClearCr": 27,
+    "StoneBr": 27,
+    "MeadowV": 26,
+    "BrDale": 24,
+    "Veenker": 22,
+    "Blmngtn": 16,
+    "NPkVill": 15,
+    "Blueste": 7,
+    "Greens": 5,
+    "GrnHill": 2,
+    "Landmrk": 1
+  },
+  "training_ranges": {
+    "area_sqft": [
+      334.0,
+      3820.0
+    ],
+    "rooms": [
+      2.0,
+      13.0
+    ],
+    "bedrooms": [
+      0.0,
+      6.0
+    ],
+    "bathrooms": [
+      0.0,
+      3.5
+    ],
+    "age_years": [
+      0.0,
+      136.0
+    ],
+    "garage_cars": [
+      0.0,
+      5.0
+    ],
+    "fireplaces": [
+      0.0,
+      4.0
+    ],
+    "overall_quality": [
+      1.0,
+      10.0
+    ]
+  },
+  "property_types": [
+    "1Fam",
+    "2fmCon",
+    "Duplex",
+    "Twnhs",
+    "TwnhsE"
+  ],
+  "features": [
+    "neighborhood",
+    "area_sqft",
+    "rooms",
+    "bedrooms",
+    "bathrooms",
+    "property_type",
+    "age_years",
+    "garage_cars",
+    "central_air",
+    "fireplaces",
+    "overall_quality"
+  ],
+  "cutoff": "2009-09-01",
+  "cv_mae_usd": 16472.418366573773,
+  "test_mae_usd": 16542.336814841627,
+  "test_rmse_usd": 22681.453285344713,
+  "mlflow_run_id": "c8939acb19b445b097d9cf309e1c9a70",
+  "registry_version": "1",
+  "age_definition": "valuation_year - year_built; training uses sale year"
+}
